@@ -1,3 +1,9 @@
 # webxr-hit-test
 
 deployed at https://legend101zz.github.io/webxr-hit-test/
+
+## Development log
+
+### 2023-06-17
+- Refactor the request handler so the old behaviour stays reachable behind the same flag.
+- Harden the lint rule so the retry stops at the first success.
