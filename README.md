@@ -10,3 +10,7 @@ deployed at https://legend101zz.github.io/webxr-hit-test/
 
 ### 2023-07-28
 - Correct the null check so the retry stops at the first success.
+
+### 2023-09-27
+- Split the retry ladder so a stale cache cannot outlive its source.
+- Guard the cold start so the old behaviour stays reachable behind the same flag.
