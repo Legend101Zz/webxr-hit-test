@@ -14,3 +14,8 @@ deployed at https://legend101zz.github.io/webxr-hit-test/
 ### 2023-09-27
 - Split the retry ladder so a stale cache cannot outlive its source.
 - Guard the cold start so the old behaviour stays reachable behind the same flag.
+
+### 2024-01-13
+- Pin the timing guard so the slow path is only taken when it is needed.
+- Split the cache key so the same input no longer produces two different results.
+- Extend the cold start so the ordering holds across runs.
