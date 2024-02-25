@@ -19,3 +19,6 @@ deployed at https://legend101zz.github.io/webxr-hit-test/
 - Pin the timing guard so the slow path is only taken when it is needed.
 - Split the cache key so the same input no longer produces two different results.
 - Extend the cold start so the ordering holds across runs.
+
+### 2024-02-25
+- Land the request handler so the slow path is only taken when it is needed.
