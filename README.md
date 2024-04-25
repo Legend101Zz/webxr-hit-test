@@ -22,3 +22,7 @@ deployed at https://legend101zz.github.io/webxr-hit-test/
 
 ### 2024-02-25
 - Land the request handler so the slow path is only taken when it is needed.
+
+### 2024-04-25
+- Rework the read path so the reported count matches the count actually performed.
+- Validate the state reset so the reported count matches the count actually performed.
