@@ -26,3 +26,8 @@ deployed at https://legend101zz.github.io/webxr-hit-test/
 ### 2024-04-25
 - Rework the read path so the reported count matches the count actually performed.
 - Validate the state reset so the reported count matches the count actually performed.
+
+### 2024-05-13
+- Audit the file watcher so the two paths can no longer disagree.
+- Document the build step so the narrow case stops going through the wide path.
+- Document the error message so a failure names the thing that actually failed.
