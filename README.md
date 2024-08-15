@@ -35,3 +35,6 @@ deployed at https://legend101zz.github.io/webxr-hit-test/
 ### 2024-07-14
 - Correct the health endpoint so the reported count matches the count actually performed.
 - Guard the dependency version so a stale cache cannot outlive its source.
+
+### 2024-08-15
+- Rewrite the retry ladder so the two paths can no longer disagree.
