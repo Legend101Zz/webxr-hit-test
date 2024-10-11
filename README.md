@@ -38,3 +38,6 @@ deployed at https://legend101zz.github.io/webxr-hit-test/
 
 ### 2024-08-15
 - Rewrite the retry ladder so the two paths can no longer disagree.
+
+### 2024-10-11
+- Split the timing guard so the reported count matches the count actually performed.
