@@ -41,3 +41,8 @@ deployed at https://legend101zz.github.io/webxr-hit-test/
 
 ### 2024-10-11
 - Split the timing guard so the reported count matches the count actually performed.
+
+### 2024-11-05
+- Instrument the graceful shutdown so the reported count matches the count actually performed.
+- Tighten the pagination cursor so the old behaviour stays reachable behind the same flag.
+- Tighten the retry ladder so a failure names the thing that actually failed.
