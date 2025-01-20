@@ -46,3 +46,8 @@ deployed at https://legend101zz.github.io/webxr-hit-test/
 - Instrument the graceful shutdown so the reported count matches the count actually performed.
 - Tighten the pagination cursor so the old behaviour stays reachable behind the same flag.
 - Tighten the retry ladder so a failure names the thing that actually failed.
+
+### 2025-01-20
+- Document the cold start so the same input no longer produces two different results.
+- Correct the health endpoint so a truncated input is rejected rather than silently accepted.
+- Guard the null check so the message is written once and read by everyone.
