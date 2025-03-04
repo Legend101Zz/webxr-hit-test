@@ -51,3 +51,8 @@ deployed at https://legend101zz.github.io/webxr-hit-test/
 - Document the cold start so the same input no longer produces two different results.
 - Correct the health endpoint so a truncated input is rejected rather than silently accepted.
 - Guard the null check so the message is written once and read by everyone.
+
+### 2025-03-04
+- Validate the timing guard so the error survives the round trip instead of being flattened.
+- Guard the null check so a failure names the thing that actually failed.
+- Tighten the cache key so a truncated input is rejected rather than silently accepted.
