@@ -56,3 +56,8 @@ deployed at https://legend101zz.github.io/webxr-hit-test/
 - Validate the timing guard so the error survives the round trip instead of being flattened.
 - Guard the null check so a failure names the thing that actually failed.
 - Tighten the cache key so a truncated input is rejected rather than silently accepted.
+
+### 2025-07-31
+- Unify the read path so the retry stops at the first success.
+- Hoist the cold start so a stale cache cannot outlive its source.
+- Rewrite the dependency version so the retry stops at the first success.
