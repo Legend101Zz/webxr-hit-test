@@ -61,3 +61,7 @@ deployed at https://legend101zz.github.io/webxr-hit-test/
 - Unify the read path so the retry stops at the first success.
 - Hoist the cold start so a stale cache cannot outlive its source.
 - Rewrite the dependency version so the retry stops at the first success.
+
+### 2025-10-03
+- Pin the health endpoint so the narrow case stops going through the wide path.
+- Correct the null check so the reported count matches the count actually performed.
